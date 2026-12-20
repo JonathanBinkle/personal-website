@@ -1,9 +1,9 @@
 sqlparse==0.6.1
 Pygments==2.21.0
 packaging==26.3
-mysqlclient==2.3.1
 Markdown==3.11.4
+mysqlclient==2.3.2
 asgiref==3.13.0
 pillow==13.0.0
-Django~=5.2.19
+Django~=5.2.20
 python-dotenv==1.2.4
